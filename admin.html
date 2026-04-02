@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Panel - Premium Store</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      .admin-container {
+        max-width: 1000px;
+        margin: 40px auto;
+        padding: 20px;
+        background: var(--card-bg);
+        border-radius: 16px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+      }
+      .admin-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 30px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        padding-bottom: 15px;
+      }
+      .form-group {
+        display: flex;
+        gap: 15px;
+        margin-bottom: 30px;
+        flex-wrap: wrap;
+      }
+      .form-group input {
+        flex: 1;
+        padding: 12px;
+        border-radius: 8px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        background: rgba(0, 0, 0, 0.2);
+        color: white;
+        min-width: 150px;
+      }
+      .btn-add {
+        background: #10b981;
+        color: white;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+      .btn-add:hover {
+        background: #059669;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: left;
+      }
+      th,
+      td {
+        padding: 15px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+      th {
+        color: #94a3b8;
+        font-weight: 600;
+      }
+      .btn-delete {
+        background: #ef4444;
+        color: white;
+        border: none;
+        padding: 8px 15px;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+      .btn-delete:hover {
+        background: #dc2626;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">Premium<span>Store</span> (Admin)</div>
+      <nav><a href="index.html">Quay lại Cửa hàng</a></nav>
+    </header>
+
+    <main class="admin-container fade-in">
+      <div class="admin-header">
+        <h2>Quản lý Sản Phẩm</h2>
+      </div>
+
+      <form id="add-product-form" class="form-group">
+        <input type="text" id="p-icon" placeholder="Icon (VD: 🎬)" required />
+        <input type="text" id="p-name" placeholder="Tên sản phẩm" required />
+        <input type="number" id="p-price" placeholder="Giá (VNĐ)" required />
+        <button type="submit" class="btn-add">+ Thêm Sản Phẩm</button>
+      </form>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Icon</th>
+            <th>Tên Sản Phẩm</th>
+            <th>Giá</th>
+            <th>Thao tác</th>
+          </tr>
+        </thead>
+        <tbody id="admin-product-list"></tbody>
+      </table>
+    </main>
+
+    <script src="admin.js"></script>
+  </body>
+</html>

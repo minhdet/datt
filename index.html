@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Premium Store - Đạt Trần</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="navbar">
+      <div class="logo">Premium<span>Store</span></div>
+      <a href="/admin" class="admin-link">Quản trị</a>
+    </div>
+
+    <div class="hero">
+      <h1 class="animate-pop">Tài Khoản Premium</h1>
+      <p>Uy tín - Nhanh chóng - Giá rẻ nhất</p>
+    </div>
+
+    <div class="container">
+      <div class="product-grid" id="products"></div>
+    </div>
+
+    <div id="modal" class="modal hidden">
+      <div class="modal-content animate-slide">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2 id="m-name"></h2>
+        <div class="timer-box">Hết hạn sau: <span id="timer">10:00</span></div>
+
+        <div class="qr-container">
+          <img id="qr-img" src="" alt="VietQR" />
+          <div id="expired-overlay" class="hidden">MÃ ĐÃ HẾT HẠN</div>
+        </div>
+
+        <div class="info-box">
+          <p>Số tiền: <strong id="m-price" style="color: #10b981"></strong></p>
+          <p>Nội dung: <strong id="m-desc" style="color: #f59e0b"></strong></p>
+        </div>
+        <p style="font-size: 0.75rem; color: #94a3b8; margin-top: 15px">
+          Vui lòng chuyển đúng nội dung để được duyệt tự động
+        </p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
